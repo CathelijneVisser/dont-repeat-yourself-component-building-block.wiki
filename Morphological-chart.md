@@ -1,0 +1,1 @@
+Dit is de chart die ik heb gebruikt.
