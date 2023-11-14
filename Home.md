@@ -7,6 +7,8 @@ Analyseren Inventariseer met je team welke componenten je kan maken voor de opdr
 Ontwerpen Onderzoek variaties voor jouw component met behulp van een morphological chart. Bespreek je ideeen met een docent voordat je verder gaat. Als je een GO hebt gekregen maak je een breakdownschets met de HTML, CSS en JS code voor het component. Schets hoe je responsive, progressive enhancement, performance en toegankelijkheid toepast.
 Bouwen Maak het component in Sveltekit.
 Testen Test het component regelmatig op toegankelijkheid, responsive design en performance en verwerk de feedack.
+
+
 [Criteria](https://github.com/CathelijneVisser/dont-repeat-yourself-component-building-block/blob/main/docs/INSTRUCTIONS.md#criteria)
 Deze opdracht is done als:
 
